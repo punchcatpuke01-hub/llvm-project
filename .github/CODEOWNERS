@@ -60,8 +60,8 @@
 /mlir/lib/Conversion/*ToROCDL @krzysz00 @kuhar
 /mlir/include/mlir/Dialect/LLVMIR/ROCDL* @krzysz00 @kuhar
 
-# Bufferization Dialect in MLIR.
-/mlir/include/mlir/Dialect/Bufferization @matthias-springer
+# Bufferization Dialect 
+/mlir/include/mlir/Dialect/Bufferization @matthias-springer 
 /mlir/lib/Dialect/Bufferization @matthias-springer
 /mlir/**/BufferizableOpInterfaceImpl.* @matthias-springer
 /mlir/Dialect/*/Transforms/Bufferize.cpp @matthias-springer
